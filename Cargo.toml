@@ -65,7 +65,7 @@ reqwest = { version = "0.12", optional = true, default-features = false, feature
     "rustls-tls",
 ] }
 ring = "0.17"
-rpassword = "7"
+rpassword = "8"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha3 = "0.12"
@@ -107,7 +107,7 @@ libc = "0.2"
 
 [target.'cfg(windows)'.dependencies]
 keyring = { version = "3.6", optional = true, features = ["windows-native"] }
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Security",
     "Win32_Security_Authorization",
